@@ -1,0 +1,6 @@
+{
+  "name": "Folio Studio",
+  "description": "A digital coloring book atelier with filtered illustration collections, precision zoomable color fill, curated pigment palettes, and high-resolution artwork export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
